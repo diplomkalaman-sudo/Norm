@@ -1,5 +1,5 @@
 # Satbayev University
-Syllabus и NormControl в одном приложении на React TypeScript Vite, сервер на Node.js (Fastify) и PostgreSQL.
+NormControl в одном приложении на React TypeScript Vite, сервер на Node.js (Fastify) и PostgreSQL.
 
 Публичный сайт: https://dante-sys.github.io/syllabus-site/ . Render обслуживает только API и БД; интерфейс, `/index.html` и статические файлы через его адрес не выдаются. При `RENDER=true` выдача интерфейса отключена независимо от `SERVE_FRONTEND`. Локальный запуск сохраняет прежнее поведение. После изменений интерфейса отдельно публикуйте сборку в `Dante-sys/syllabus-site` с `VITE_API_URL=https://syllabus-su.onrender.com`.
 ## Запуск
