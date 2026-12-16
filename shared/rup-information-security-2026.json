@@ -1,0 +1,1475 @@
+[
+  {
+    "id": "6B06301-2026-HUM137-1",
+    "code": "HUM137",
+    "semester": 1,
+    "credits": 5.0,
+    "nameRu": "История Казахстана",
+    "nameKk": "Қазақстан тарихы",
+    "nameEn": "History of Kazakhstan",
+    "cycle": {
+      "kk": "ЖББП, МК",
+      "ru": "ООД, ОК",
+      "en": "GED, RC"
+    },
+    "contactHours": [
+      15,
+      0,
+      30
+    ]
+  },
+  {
+    "id": "6B06301-2026-KFK101-1",
+    "code": "KFK101",
+    "semester": 1,
+    "credits": 2.0,
+    "nameRu": "Физическая культура I",
+    "nameKk": "Дене шынықтыру I",
+    "nameEn": "Physical Culture I",
+    "cycle": {
+      "kk": "ЖББП, МК",
+      "ru": "ООД, ОК",
+      "en": "GED, RC"
+    },
+    "contactHours": [
+      0,
+      0,
+      30
+    ]
+  },
+  {
+    "id": "6B06301-2026-LNG104-1",
+    "code": "LNG104",
+    "semester": 1,
+    "credits": 5.0,
+    "nameRu": "Казахский (русский) язык",
+    "nameKk": "Қазақ (орыс) тілі",
+    "nameEn": "Kazakh (Russian) Language",
+    "cycle": {
+      "kk": "ЖББП, МК",
+      "ru": "ООД, ОК",
+      "en": "GED, RC"
+    },
+    "contactHours": [
+      0,
+      0,
+      45
+    ]
+  },
+  {
+    "id": "6B06301-2026-LNG108-1",
+    "code": "LNG108",
+    "semester": 1,
+    "credits": 5.0,
+    "nameRu": "Иностранный язык",
+    "nameKk": "Шетел тілі",
+    "nameEn": "Foreign Language",
+    "cycle": {
+      "kk": "ЖББП, МК",
+      "ru": "ООД, ОК",
+      "en": "GED, RC"
+    },
+    "contactHours": [
+      0,
+      0,
+      45
+    ]
+  },
+  {
+    "id": "6B06301-2026-MAT101-1",
+    "code": "MAT101",
+    "semester": 1,
+    "credits": 5.0,
+    "nameRu": "Математика I",
+    "nameKk": "Математика I",
+    "nameEn": "Mathematics I",
+    "cycle": {
+      "kk": "БП, ЖООК",
+      "ru": "БД, ВК",
+      "en": "BD, UC"
+    },
+    "contactHours": [
+      15,
+      0,
+      30
+    ]
+  },
+  {
+    "id": "6B06301-2026-PHY111-1",
+    "code": "PHY111",
+    "semester": 1,
+    "credits": 5.0,
+    "nameRu": "Физика I",
+    "nameKk": "Физика I",
+    "nameEn": "Physics I",
+    "cycle": {
+      "kk": "БП, ЖООК",
+      "ru": "БД, ВК",
+      "en": "BD, UC"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC540-1",
+    "code": "SEC540",
+    "semester": 1,
+    "credits": 4.0,
+    "nameRu": "Введение в информационную безопасность",
+    "nameKk": "Ақпараттық қауіпсіздікке кіріспе",
+    "nameEn": "Introduction to Information Security",
+    "cycle": {
+      "kk": "БП, ЖООК",
+      "ru": "БД, ВК",
+      "en": "BD, UC"
+    },
+    "contactHours": [
+      30,
+      15,
+      0
+    ]
+  },
+  {
+    "id": "6B06301-2026-AAP510-2",
+    "code": "AAP510",
+    "semester": 2,
+    "credits": 2.0,
+    "nameRu": "Учебная практика",
+    "nameKk": "Оқу тəжірибесі",
+    "nameEn": "Practical Training",
+    "cycle": {
+      "kk": "БП, ЖООК",
+      "ru": "БД, ВК",
+      "en": "BD, UC"
+    },
+    "contactHours": [
+      0,
+      0,
+      30
+    ]
+  },
+  {
+    "id": "6B06301-2026-CSE155-2",
+    "code": "CSE155",
+    "semester": 2,
+    "credits": 5.0,
+    "nameRu": "Алгоритмизация и основы программирования",
+    "nameKk": "Алгоритмдеу жəне программалау негіздері",
+    "nameEn": "Algorithmization and Programming",
+    "cycle": {
+      "kk": "БП, ЖООК",
+      "ru": "БД, ВК",
+      "en": "BD, UC"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-KFK102-2",
+    "code": "KFK102",
+    "semester": 2,
+    "credits": 2.0,
+    "nameRu": "Физическая культура II",
+    "nameKk": "Дене шынықтыру II",
+    "nameEn": "Physical Culture II",
+    "cycle": {
+      "kk": "ЖББП, МК",
+      "ru": "ООД, ОК",
+      "en": "GED, RC"
+    },
+    "contactHours": [
+      0,
+      0,
+      30
+    ]
+  },
+  {
+    "id": "6B06301-2026-LNG104-2",
+    "code": "LNG104",
+    "semester": 2,
+    "credits": 5.0,
+    "nameRu": "Казахский (русский) язык",
+    "nameKk": "Қазақ (орыс) тілі",
+    "nameEn": "Kazakh (Russian) Language",
+    "cycle": {
+      "kk": "ЖББП, МК",
+      "ru": "ООД, ОК",
+      "en": "GED, RC"
+    },
+    "contactHours": [
+      0,
+      0,
+      45
+    ]
+  },
+  {
+    "id": "6B06301-2026-LNG108-2",
+    "code": "LNG108",
+    "semester": 2,
+    "credits": 5.0,
+    "nameRu": "Иностранный язык",
+    "nameKk": "Шетел тілі",
+    "nameEn": "Foreign Language",
+    "cycle": {
+      "kk": "ЖББП, МК",
+      "ru": "ООД, ОК",
+      "en": "GED, RC"
+    },
+    "contactHours": [
+      0,
+      0,
+      45
+    ]
+  },
+  {
+    "id": "6B06301-2026-MAT102-2",
+    "code": "MAT102",
+    "semester": 2,
+    "credits": 5.0,
+    "nameRu": "Математика II",
+    "nameKk": "Математика II",
+    "nameEn": "Mathematics II",
+    "cycle": {
+      "kk": "БП, ЖООК",
+      "ru": "БД, ВК",
+      "en": "BD, UC"
+    },
+    "contactHours": [
+      15,
+      0,
+      30
+    ],
+    "prerequisites": {
+      "kk": "MAT101",
+      "ru": "MAT101",
+      "en": "MAT101"
+    }
+  },
+  {
+    "id": "6B06301-2026-PHY112-2",
+    "code": "PHY112",
+    "semester": 2,
+    "credits": 5.0,
+    "nameRu": "Физика II",
+    "nameKk": "Физика II",
+    "nameEn": "Physics II",
+    "cycle": {
+      "kk": "БП, ЖООК",
+      "ru": "БД, ВК",
+      "en": "BD, UC"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ],
+    "prerequisites": {
+      "kk": "PHY111",
+      "ru": "PHY111",
+      "en": "PHY111"
+    }
+  },
+  {
+    "id": "6B06301-2026-HUM132-3",
+    "code": "HUM132",
+    "semester": 3,
+    "credits": 5.0,
+    "nameRu": "Философия",
+    "nameKk": "Философия",
+    "nameEn": "Philosophy",
+    "cycle": {
+      "kk": "ЖББП, МК",
+      "ru": "ООД, ОК",
+      "en": "GED, RC"
+    },
+    "contactHours": [
+      15,
+      0,
+      30
+    ]
+  },
+  {
+    "id": "6B06301-2026-ISS149-3",
+    "code": "ISS149",
+    "semester": 3,
+    "credits": 5.0,
+    "nameRu": "Основы баз данных",
+    "nameKk": "Деректер қорының негіздері",
+    "nameEn": "Fundamentals of Databases",
+    "cycle": {
+      "kk": "БП, ЖООК",
+      "ru": "БД, ВК",
+      "en": "BD, UC"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-KFK103-3",
+    "code": "KFK103",
+    "semester": 3,
+    "credits": 2.0,
+    "nameRu": "Физическая культура III",
+    "nameKk": "Дене шынықтыру III",
+    "nameEn": "Physical Culture III",
+    "cycle": {
+      "kk": "ЖББП, МК",
+      "ru": "ООД, ОК",
+      "en": "GED, RC"
+    },
+    "contactHours": [
+      0,
+      0,
+      30
+    ]
+  },
+  {
+    "id": "6B06301-2026-MAT103-3",
+    "code": "MAT103",
+    "semester": 3,
+    "credits": 5.0,
+    "nameRu": "Математика III",
+    "nameKk": "Математика III",
+    "nameEn": "Mathematics III",
+    "cycle": {
+      "kk": "БП, ЖООК",
+      "ru": "БД, ВК",
+      "en": "BD, UC"
+    },
+    "contactHours": [
+      15,
+      0,
+      30
+    ],
+    "prerequisites": {
+      "kk": "MAT102",
+      "ru": "MAT102",
+      "en": "MAT102"
+    }
+  },
+  {
+    "id": "6B06301-2026-MAT477-3",
+    "code": "MAT477",
+    "semester": 3,
+    "credits": 5.0,
+    "nameRu": "Дискретная математика",
+    "nameKk": "Дискретті математика",
+    "nameEn": "Discrete Math",
+    "cycle": {
+      "kk": "БП, ЖООК",
+      "ru": "БД, ВК",
+      "en": "BD, UC"
+    },
+    "contactHours": [
+      15,
+      0,
+      30
+    ]
+  },
+  {
+    "id": "6B06301-2026-MIN901-3",
+    "code": "MIN901",
+    "semester": 3,
+    "credits": 5.0,
+    "nameRu": "Minor I",
+    "nameKk": "Minor I",
+    "nameEn": "Minor I",
+    "cycle": {
+      "kk": "БП, ТК",
+      "ru": "БД, КВ",
+      "en": "BD, CCH"
+    },
+    "contactHours": [
+      0,
+      0,
+      45
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC545-3",
+    "code": "SEC545",
+    "semester": 3,
+    "credits": 4.0,
+    "nameRu": "Микроэлектроника",
+    "nameKk": "Микроэлектроника",
+    "nameEn": "Microelectronics",
+    "cycle": {
+      "kk": "БП, ЖООК",
+      "ru": "БД, ВК",
+      "en": "BD, UC"
+    },
+    "contactHours": [
+      30,
+      15,
+      0
+    ]
+  },
+  {
+    "id": "6B06301-2026-AAP514-4",
+    "code": "AAP514",
+    "semester": 4,
+    "credits": 3.0,
+    "nameRu": "Производственная практика I",
+    "nameKk": "Өндірістік практика I",
+    "nameEn": "Industrial Practice I",
+    "cycle": {
+      "kk": "ПП, ЖООК",
+      "ru": "ПД, ВК",
+      "en": "PD, UC"
+    },
+    "contactHours": [
+      0,
+      0,
+      45
+    ]
+  },
+  {
+    "id": "6B06301-2026-CSE677-4",
+    "code": "CSE677",
+    "semester": 4,
+    "credits": 5.0,
+    "nameRu": "Информационно-коммуникационные технологии",
+    "nameKk": "Ақпараттық-коммуникациялық технологиялар",
+    "nameEn": "Information and Communication Technology",
+    "cycle": {
+      "kk": "ЖББП, МК",
+      "ru": "ООД, ОК",
+      "en": "GED, RC"
+    },
+    "contactHours": [
+      30,
+      15,
+      0
+    ]
+  },
+  {
+    "id": "6B06301-2026-KFK104-4",
+    "code": "KFK104",
+    "semester": 4,
+    "credits": 2.0,
+    "nameRu": "Физическая культура IV",
+    "nameKk": "Дене шынықтыру IV",
+    "nameEn": "Physical Culture IV",
+    "cycle": {
+      "kk": "ЖББП, МК",
+      "ru": "ООД, ОК",
+      "en": "GED, RC"
+    },
+    "contactHours": [
+      0,
+      0,
+      30
+    ]
+  },
+  {
+    "id": "6B06301-2026-MAT177-4",
+    "code": "MAT177",
+    "semester": 4,
+    "credits": 5.0,
+    "nameRu": "Теория вероятностей и математическая статистика",
+    "nameKk": "Ықтималдық теориясы жəне математикалық статистика",
+    "nameEn": "Theory of Probability and Mathematical Statistics",
+    "cycle": {
+      "kk": "БП, ЖООК",
+      "ru": "БД, ВК",
+      "en": "BD, UC"
+    },
+    "contactHours": [
+      15,
+      0,
+      30
+    ]
+  },
+  {
+    "id": "6B06301-2026-MIN902-4",
+    "code": "MIN902",
+    "semester": 4,
+    "credits": 5.0,
+    "nameRu": "Minor II",
+    "nameKk": "Minor II",
+    "nameEn": "Minor II",
+    "cycle": {
+      "kk": "БП, ТК",
+      "ru": "БД, КВ",
+      "en": "BD, CCH"
+    },
+    "contactHours": [
+      0,
+      0,
+      45
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC542-4",
+    "code": "SEC542",
+    "semester": 4,
+    "credits": 5.0,
+    "nameRu": "Сетевые технологии",
+    "nameKk": "Желілік технологиялар",
+    "nameEn": "Network Technologies",
+    "cycle": {
+      "kk": "БП, ЖООК",
+      "ru": "БД, ВК",
+      "en": "BD, UC"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC543-4",
+    "code": "SEC543",
+    "semester": 4,
+    "credits": 4.0,
+    "nameRu": "Цифровые основы защиты информации",
+    "nameKk": "Ақпаратты қорғаудың цифрлық негіздері",
+    "nameEn": "Digital Foundations of Information Protection",
+    "cycle": {
+      "kk": "БП, ЖООК",
+      "ru": "БД, ВК",
+      "en": "BD, UC"
+    },
+    "contactHours": [
+      30,
+      0,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-CHE656-5",
+    "code": "CHE656",
+    "semester": 5,
+    "credits": 5.0,
+    "nameRu": "Экология и безопасность жизнедеятельности",
+    "nameKk": "Экология жəне тіршілік қауіпсіздігі",
+    "nameEn": "Ecology and Life Safety",
+    "cycle": {
+      "kk": "ЖББП, ТК",
+      "ru": "ООД, КВ",
+      "en": "GED, CCH"
+    },
+    "contactHours": [
+      30,
+      0,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-ELC823-5",
+    "code": "ELC823",
+    "semester": 5,
+    "credits": 5.0,
+    "nameRu": "Основы научных исследований",
+    "nameKk": "Ғылыми зерттеулердің негіздері",
+    "nameEn": "Fundamentals of Scientific Research",
+    "cycle": {
+      "kk": "ЖББП, ТК",
+      "ru": "ООД, КВ",
+      "en": "GED, CCH"
+    },
+    "contactHours": [
+      30,
+      0,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-HUM120-5",
+    "code": "HUM120",
+    "semester": 5,
+    "credits": 3.0,
+    "nameRu": "Модуль социально-политических знаний (социология, политология)",
+    "nameKk": "Əлеуметтік-саясаттану білім модулі (əлеуметтану, саясаттану)",
+    "nameEn": "Module of Socio-Political Knowledge (Sociology, Political Science)",
+    "cycle": {
+      "kk": "ЖББП, МК",
+      "ru": "ООД, ОК",
+      "en": "GED, RC"
+    },
+    "contactHours": [
+      15,
+      0,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-HUM136-5",
+    "code": "HUM136",
+    "semester": 5,
+    "credits": 5.0,
+    "nameRu": "Основы антикоррупционной культуры и права",
+    "nameKk": "Сыбайлас жемқорлыққа қарсы мəдениет пен құқық негіздері",
+    "nameEn": "Fundamentals of Anti-Corruption Culture and Law",
+    "cycle": {
+      "kk": "ЖББП, ТК",
+      "ru": "ООД, КВ",
+      "en": "GED, CCH"
+    },
+    "contactHours": [
+      30,
+      0,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-MNG575-5",
+    "code": "MNG575",
+    "semester": 5,
+    "credits": 5.0,
+    "nameRu": "Основы экономики, предпринимательства и финансовой грамотности",
+    "nameKk": "Экономика, кəсіпкерлік жəне қаржылық сауаттылық негіздері",
+    "nameEn": "Foundations of Economics, Entrepreneurship and Financial Literacy",
+    "cycle": {
+      "kk": "ЖББП, ТК",
+      "ru": "ООД, КВ",
+      "en": "GED, CCH"
+    },
+    "contactHours": [
+      30,
+      0,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC541-5",
+    "code": "SEC541",
+    "semester": 5,
+    "credits": 4.0,
+    "nameRu": "Web- программирование и информационная безопасность",
+    "nameKk": "Web-бағдарламалау жəне ақпараттық қауіпсіздік",
+    "nameEn": "Web Programming and Information Security",
+    "cycle": {
+      "kk": "ПП, ЖООК",
+      "ru": "ПД, ВК",
+      "en": "PD, UC"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC544-5",
+    "code": "SEC544",
+    "semester": 5,
+    "credits": 5.0,
+    "nameRu": "Безопасность операционных систем",
+    "nameKk": "Операциялық жүйелердің қауіпсіздігі",
+    "nameEn": "Operating System Security",
+    "cycle": {
+      "kk": "БП, ЖООК",
+      "ru": "БД, ВК",
+      "en": "BD, UC"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC546-5",
+    "code": "SEC546",
+    "semester": 5,
+    "credits": 5.0,
+    "nameRu": "Основы криптографической защиты информации",
+    "nameKk": "Ақпаратты қорғаудың криптографиялық негіздері",
+    "nameEn": "Fundamentals of Cryptographic Information Protection",
+    "cycle": {
+      "kk": "БП, ЖООК",
+      "ru": "БД, ВК",
+      "en": "BD, UC"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC557-5",
+    "code": "SEC557",
+    "semester": 5,
+    "credits": 5.0,
+    "nameRu": "Информационная безопасность и объектно-ориентированное программирование",
+    "nameKk": "Ақпараттық қауіпсіздік жəне объектіге бағытталған программалау",
+    "nameEn": "Information Security and Object-Oriented Programming",
+    "cycle": {
+      "kk": "ПП, ЖООК",
+      "ru": "ПД, ВК",
+      "en": "PD, UC"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC558-5",
+    "code": "SEC558",
+    "semester": 5,
+    "credits": 4.0,
+    "nameRu": "Технологии защиты компьютерной информации",
+    "nameKk": "Компьютерлік ақпаратты қорғау технологиялары",
+    "nameEn": "Computer Information Protection Technologies",
+    "cycle": {
+      "kk": "ПП, ЖООК",
+      "ru": "ПД, ВК",
+      "en": "PD, UC"
+    },
+    "contactHours": [
+      30,
+      0,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-AAP513-6",
+    "code": "AAP513",
+    "semester": 6,
+    "credits": 3.0,
+    "nameRu": "Производственная практика II",
+    "nameKk": "Өндірістік практика II",
+    "nameEn": "Industrial Practice II",
+    "cycle": {
+      "kk": "ПП, ЖООК",
+      "ru": "ПД, ВК",
+      "en": "PD, UC"
+    },
+    "contactHours": [
+      0,
+      0,
+      45
+    ]
+  },
+  {
+    "id": "6B06301-2026-CHE950-6",
+    "code": "CHE950",
+    "semester": 6,
+    "credits": 5.0,
+    "nameRu": "Принципы ESG в инклюзивной культуре",
+    "nameKk": "Инклюзивті мəдениеттегі ESG қағидаттары",
+    "nameEn": "ESG Principles in Inclusive Culture",
+    "cycle": {
+      "kk": "БП, ТК",
+      "ru": "БД, КВ",
+      "en": "BD, CCH"
+    },
+    "contactHours": [
+      30,
+      0,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-CSE880-6",
+    "code": "CSE880",
+    "semester": 6,
+    "credits": 5.0,
+    "nameRu": "Основы искусственного интеллекта",
+    "nameKk": "Жасанды интеллект негіздері",
+    "nameEn": "Fundamentals of Artificial Intelligence",
+    "cycle": {
+      "kk": "БП, ТК",
+      "ru": "БД, КВ",
+      "en": "BD, CCH"
+    },
+    "contactHours": [
+      30,
+      0,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-HUM134-6",
+    "code": "HUM134",
+    "semester": 6,
+    "credits": 5.0,
+    "nameRu": "Модуль социально-политических знаний (культурология, психология)",
+    "nameKk": "Əлеуметтік-саясаттану білім модулі (мəдениеттану, психология)",
+    "nameEn": "Module of Socio-Political Knowledge (Cultural Studies, Psychology)",
+    "cycle": {
+      "kk": "ЖББП, МК",
+      "ru": "ООД, ОК",
+      "en": "GED, RC"
+    },
+    "contactHours": [
+      30,
+      0,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-MNG562-6",
+    "code": "MNG562",
+    "semester": 6,
+    "credits": 5.0,
+    "nameRu": "Правовое регулирование интеллектуальной собственности",
+    "nameKk": "Зияткерлік меншікті құқықтық реттеу",
+    "nameEn": "Legal Regulation of Intellectual Property",
+    "cycle": {
+      "kk": "БП, ТК",
+      "ru": "БД, КВ",
+      "en": "BD, CCH"
+    },
+    "contactHours": [
+      30,
+      0,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-MNG563-6",
+    "code": "MNG563",
+    "semester": 6,
+    "credits": 5.0,
+    "nameRu": "Основы устойчивого развития и ESG-проекты в Казахстане",
+    "nameKk": "Қазақстандағы тұрақты даму негіздері жəне ESG жобалары",
+    "nameEn": "Fundamentals of Sustainable Development and ESG Projects in Kazakhstan",
+    "cycle": {
+      "kk": "БП, ТК",
+      "ru": "БД, КВ",
+      "en": "BD, CCH"
+    },
+    "contactHours": [
+      30,
+      0,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC547-6",
+    "code": "SEC547",
+    "semester": 6,
+    "credits": 4.0,
+    "nameRu": "Цифровая схемотехника",
+    "nameKk": "Цифрлық схемотехника",
+    "nameEn": "Digital Electronics",
+    "cycle": {
+      "kk": "БП, ЖООК",
+      "ru": "БД, ВК",
+      "en": "BD, UC"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC548-6",
+    "code": "SEC548",
+    "semester": 6,
+    "credits": 4.0,
+    "nameRu": "Проектирование цифровых устройств",
+    "nameKk": "Цифрлық құрылғыларды жобалау",
+    "nameEn": "Digital Systems Design",
+    "cycle": {
+      "kk": "БП, ЖООК",
+      "ru": "БД, ВК",
+      "en": "BD, UC"
+    },
+    "contactHours": [
+      30,
+      0,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC549-6",
+    "code": "SEC549",
+    "semester": 6,
+    "credits": 4.0,
+    "nameRu": "Блокчейн в кибербезопасности",
+    "nameKk": "Киберқауіпсіздіктегі блокчейн",
+    "nameEn": "Blockchain in Cybersecurity",
+    "cycle": {
+      "kk": "БП, ЖООК",
+      "ru": "БД, ВК",
+      "en": "BD, UC"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC552-6",
+    "code": "SEC552",
+    "semester": 6,
+    "credits": 5.0,
+    "nameRu": "Проектирование безопасных Web-приложений",
+    "nameKk": "Қауіпсіз Web-қолданбаларды жобалау",
+    "nameEn": "Designing Secure Web Applications",
+    "cycle": {
+      "kk": "БП, ТК",
+      "ru": "БД, КВ",
+      "en": "BD, CCH"
+    },
+    "contactHours": [
+      30,
+      0,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC570-6",
+    "code": "SEC570",
+    "semester": 6,
+    "credits": 4.0,
+    "nameRu": "Децентрализованные приложения",
+    "nameKk": "Орталықтандырылмаған қосымшалар",
+    "nameEn": "Decentralized Applications",
+    "cycle": {
+      "kk": "ПП, ТК",
+      "ru": "ПД, КВ",
+      "en": "PD, CCH"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC582-6",
+    "code": "SEC582",
+    "semester": 6,
+    "credits": 4.0,
+    "nameRu": "Безопасность сетевых технологий",
+    "nameKk": "Желілік технологиялардың қауіпсіздігі",
+    "nameEn": "Network Technology Security",
+    "cycle": {
+      "kk": "ПП, ТК",
+      "ru": "ПД, КВ",
+      "en": "PD, CCH"
+    },
+    "contactHours": [
+      30,
+      15,
+      0
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC583-6",
+    "code": "SEC583",
+    "semester": 6,
+    "credits": 4.0,
+    "nameRu": "Математика криптографии",
+    "nameKk": "Криптография математикасы",
+    "nameEn": "Mathematics of Cryptography",
+    "cycle": {
+      "kk": "ПП, ТК",
+      "ru": "ПД, КВ",
+      "en": "PD, CCH"
+    },
+    "contactHours": [
+      30,
+      0,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC587-6",
+    "code": "SEC587",
+    "semester": 6,
+    "credits": 4.0,
+    "nameRu": "Финансовая разведка и антифрод",
+    "nameKk": "Қаржылық барлау жəне антифрод",
+    "nameEn": "Financial Intelligence and Anti -Fraud",
+    "cycle": {
+      "kk": "ПП, ТК",
+      "ru": "ПД, КВ",
+      "en": "PD, CCH"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC550-7",
+    "code": "SEC550",
+    "semester": 7,
+    "credits": 5.0,
+    "nameRu": "Безопасность компьютерных систем",
+    "nameKk": "Компьютерлік жүйелердің қауіпсіздігі",
+    "nameEn": "Computer Systems Security",
+    "cycle": {
+      "kk": "БП, ЖООК",
+      "ru": "БД, ВК",
+      "en": "BD, UC"
+    },
+    "contactHours": [
+      30,
+      0,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC551-7",
+    "code": "SEC551",
+    "semester": 7,
+    "credits": 5.0,
+    "nameRu": "Проектирование и защита серверных баз данных",
+    "nameKk": "Серверлік дерекқорларды жобалау жəне қорғау",
+    "nameEn": "Server Database Design and Security",
+    "cycle": {
+      "kk": "БП, ЖООК",
+      "ru": "БД, ВК",
+      "en": "BD, UC"
+    },
+    "contactHours": [
+      30,
+      15,
+      0
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC559-7",
+    "code": "SEC559",
+    "semester": 7,
+    "credits": 5.0,
+    "nameRu": "Python для решения задач кибербезопасности.",
+    "nameKk": "Киберқауіпсіздік мəселелерін шешуге арналған Python.",
+    "nameEn": "Python for Cybersecurity",
+    "cycle": {
+      "kk": "ПП, ЖООК",
+      "ru": "ПД, ВК",
+      "en": "PD, UC"
+    },
+    "contactHours": [
+      30,
+      15,
+      0
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC560-7",
+    "code": "SEC560",
+    "semester": 7,
+    "credits": 5.0,
+    "nameRu": "Социально-правовые аспекты ИБ и социальная инженерия",
+    "nameKk": "Ақпараттық қауіпсіздіктің əлеуметтік құқықтық аспектілері жəне əлеуметтік инженерия",
+    "nameEn": "Socio-Legal Aspects of Information Security and Social Engineering",
+    "cycle": {
+      "kk": "ПП, ЖООК",
+      "ru": "ПД, ВК",
+      "en": "PD, UC"
+    },
+    "contactHours": [
+      30,
+      0,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC566-7",
+    "code": "SEC566",
+    "semester": 7,
+    "credits": 5.0,
+    "nameRu": "Capstone Project",
+    "nameKk": "Capstone Project",
+    "nameEn": "Capstone Project",
+    "cycle": {
+      "kk": "ПП, ТК",
+      "ru": "ПД, КВ",
+      "en": "PD, CCH"
+    },
+    "contactHours": [
+      0,
+      0,
+      45
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC571-7",
+    "code": "SEC571",
+    "semester": 7,
+    "credits": 5.0,
+    "nameRu": "Системное администрирование и информационная безопасность",
+    "nameKk": "Жүйелік əкімшілендіру жəне ақпараттық қауіпсіздік",
+    "nameEn": "System Administration and Information Security",
+    "cycle": {
+      "kk": "ПП, ТК",
+      "ru": "ПД, КВ",
+      "en": "PD, CCH"
+    },
+    "contactHours": [
+      30,
+      0,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC572-7",
+    "code": "SEC572",
+    "semester": 7,
+    "credits": 5.0,
+    "nameRu": "Криптографические системы защиты информации",
+    "nameKk": "Ақпаратық қорғаудің криптографиялық жүйелері",
+    "nameEn": "Cryptographic Systems of Information Protection",
+    "cycle": {
+      "kk": "ПП, ТК",
+      "ru": "ПД, КВ",
+      "en": "PD, CCH"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC573-7",
+    "code": "SEC573",
+    "semester": 7,
+    "credits": 5.0,
+    "nameRu": "Введение в web3",
+    "nameKk": "Web3-ке кіріспе",
+    "nameEn": "Introduction to Web3",
+    "cycle": {
+      "kk": "ПП, ТК",
+      "ru": "ПД, КВ",
+      "en": "PD, CCH"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC579-7",
+    "code": "SEC579",
+    "semester": 7,
+    "credits": 5.0,
+    "nameRu": "Системы предотвращения и обнаружения вторжений",
+    "nameKk": "Шабуылдарды алдыналу жəне анықтау жүйелері",
+    "nameEn": "Intrusion Detection and Prevention Systems",
+    "cycle": {
+      "kk": "ПП, ЖООК",
+      "ru": "ПД, ВК",
+      "en": "PD, UC"
+    },
+    "contactHours": [
+      30,
+      15,
+      0
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC580-7",
+    "code": "SEC580",
+    "semester": 7,
+    "credits": 5.0,
+    "nameRu": "Стандартизация и сертификация криптографических средств",
+    "nameKk": "Криптографиялық құралдарды стандарттау жəне сертификаттау",
+    "nameEn": "Standardization and Certification of Cryptographic Systems",
+    "cycle": {
+      "kk": "ПП, ТК",
+      "ru": "ПД, КВ",
+      "en": "PD, CCH"
+    },
+    "contactHours": [
+      30,
+      0,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC581-7",
+    "code": "SEC581",
+    "semester": 7,
+    "credits": 5.0,
+    "nameRu": "Архитектура смарт-контрактов",
+    "nameKk": "Смарт-келісімшарттардың архитектурасы",
+    "nameEn": "Smart Contract Architecture",
+    "cycle": {
+      "kk": "ПП, ТК",
+      "ru": "ПД, КВ",
+      "en": "PD, CCH"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC586-7",
+    "code": "SEC586",
+    "semester": 7,
+    "credits": 5.0,
+    "nameRu": "Криптовалюты и блокчейн - расследования",
+    "nameKk": "Криптовалюталар жəне блокчейн - тергеулер",
+    "nameEn": "Cryptocurrencies and Blockchain Investigations",
+    "cycle": {
+      "kk": "ПП, ТК",
+      "ru": "ПД, КВ",
+      "en": "PD, CCH"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC588-7",
+    "code": "SEC588",
+    "semester": 7,
+    "credits": 5.0,
+    "nameRu": "Психология и поведенческие аспекты",
+    "nameKk": "Психология жəне мінез -құлық аспектілері",
+    "nameEn": "Psychology and Behavioral Aspects",
+    "cycle": {
+      "kk": "ПП, ТК",
+      "ru": "ПД, КВ",
+      "en": "PD, CCH"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-ECA103-8",
+    "code": "ECA103",
+    "semester": 8,
+    "credits": 8.0,
+    "nameRu": "Итоговая аттестация",
+    "nameKk": "Қорытынды аттестация",
+    "nameEn": "Final examination",
+    "cycle": {
+      "kk": "ҚА",
+      "ru": "ИА",
+      "en": "FA"
+    }
+  },
+  {
+    "id": "6B06301-2026-SEC553-8",
+    "code": "SEC553",
+    "semester": 8,
+    "credits": 5.0,
+    "nameRu": "Инструменты пентеста и этичный хакинг",
+    "nameKk": "Пентест құралдары жəне этикалық хакинг",
+    "nameEn": "Penetration Testing and Ethical Hacking",
+    "cycle": {
+      "kk": "БП, ТК",
+      "ru": "БД, КВ",
+      "en": "BD, CCH"
+    },
+    "contactHours": [
+      30,
+      15,
+      0
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC554-8",
+    "code": "SEC554",
+    "semester": 8,
+    "credits": 5.0,
+    "nameRu": "Выявление и анализ уязвимостей",
+    "nameKk": "Осалдықтарды анықтау жəне талдау",
+    "nameEn": "Vulnerability Assessment and Analysis",
+    "cycle": {
+      "kk": "БП, ТК",
+      "ru": "БД, КВ",
+      "en": "BD, CCH"
+    },
+    "contactHours": [
+      30,
+      15,
+      0
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC555-8",
+    "code": "SEC555",
+    "semester": 8,
+    "credits": 5.0,
+    "nameRu": "Каналы утечки и техническая защита информации",
+    "nameKk": "Ақпараттың ағып кету арналары жəне ақпаратты техникалық қорғау",
+    "nameEn": "Information Leakage Channels and Technical Information Protection",
+    "cycle": {
+      "kk": "БП, ТК",
+      "ru": "БД, КВ",
+      "en": "BD, CCH"
+    },
+    "contactHours": [
+      30,
+      15,
+      0
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC561-8",
+    "code": "SEC561",
+    "semester": 8,
+    "credits": 4.0,
+    "nameRu": "ИИ для кибербезопасности",
+    "nameKk": "Киберқауіпсіздік үшін ЖИ",
+    "nameEn": "Artificial Intelligence for Cybersecurity",
+    "cycle": {
+      "kk": "ПП, ЖООК",
+      "ru": "ПД, ВК",
+      "en": "PD, UC"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC574-8",
+    "code": "SEC574",
+    "semester": 8,
+    "credits": 5.0,
+    "nameRu": "Безопасность интернет вещей",
+    "nameKk": "Интернет заттардың қауіпсіздігі",
+    "nameEn": "Internet of Things Security",
+    "cycle": {
+      "kk": "ПП, ТК",
+      "ru": "ПД, КВ",
+      "en": "PD, CCH"
+    },
+    "contactHours": [
+      30,
+      15,
+      0
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC575-8",
+    "code": "SEC575",
+    "semester": 8,
+    "credits": 5.0,
+    "nameRu": "Проектирование крипто-графических систем защиты информации",
+    "nameKk": "Ақпаратты қорғаудың криптографиялық жүйелерін жобалау",
+    "nameEn": "Design of Cryptographic Information Protection Systems",
+    "cycle": {
+      "kk": "ПП, ТК",
+      "ru": "ПД, КВ",
+      "en": "PD, CCH"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC576-8",
+    "code": "SEC576",
+    "semester": 8,
+    "credits": 5.0,
+    "nameRu": "Блокчейн бизнес модели",
+    "nameKk": "Блокчейн бизнес модельдері",
+    "nameEn": "Blockchain Business Models",
+    "cycle": {
+      "kk": "ПП, ТК",
+      "ru": "ПД, КВ",
+      "en": "PD, CCH"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC577-8",
+    "code": "SEC577",
+    "semester": 8,
+    "credits": 4.0,
+    "nameRu": "Безопасность облачных технологий",
+    "nameKk": "Бұлттық технологиялар қауіпсіздігі",
+    "nameEn": "Cloud Technology Security",
+    "cycle": {
+      "kk": "ПП, ЖООК",
+      "ru": "ПД, ВК",
+      "en": "PD, UC"
+    },
+    "contactHours": [
+      30,
+      15,
+      0
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC578-8",
+    "code": "SEC578",
+    "semester": 8,
+    "credits": 4.0,
+    "nameRu": "Цифровая криминалистика",
+    "nameKk": "Цифрлық криминалистика",
+    "nameEn": "Digital Forensics",
+    "cycle": {
+      "kk": "ПП, ЖООК",
+      "ru": "ПД, ВК",
+      "en": "PD, UC"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC585-8",
+    "code": "SEC585",
+    "semester": 8,
+    "credits": 5.0,
+    "nameRu": "Техническая кибербезопасность",
+    "nameKk": "Техникалық киберқауіпсіздік",
+    "nameEn": "Technical Cybersecurity",
+    "cycle": {
+      "kk": "БП, ТК",
+      "ru": "БД, КВ",
+      "en": "BD, CCH"
+    },
+    "contactHours": [
+      30,
+      15,
+      0
+    ]
+  },
+  {
+    "id": "6B06301-2026-SEC589-8",
+    "code": "SEC589",
+    "semester": 8,
+    "credits": 5.0,
+    "nameRu": "Расследование киберпреступлений и аналитика цифровых финансовых потоков",
+    "nameKk": "Киберқылмыстарды тергеу жəне цифрлық қаржылық ағындарды талдау",
+    "nameEn": "Cybercrime Investigation and Digital Financial Flow Analytics",
+    "cycle": {
+      "kk": "ПП, ТК",
+      "ru": "ПД, КВ",
+      "en": "PD, CCH"
+    },
+    "contactHours": [
+      15,
+      15,
+      15
+    ]
+  }
+]

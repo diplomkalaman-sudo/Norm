@@ -1,0 +1,46 @@
+{
+  "name": "@satbayev-syllabus/server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc --noEmit && node scripts/build.mjs",
+    "start": "node dist/index.js",
+    "migrate": "tsx src/cli/migrate.ts",
+    "seed": "tsx src/cli/seed.ts",
+    "templates": "tsx scripts/prepare-templates.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "serve": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.1.0",
+    "@fastify/cookie": "11.0.1",
+    "@fastify/helmet": "13.0.0",
+    "@fastify/rate-limit": "10.2.1",
+    "@fastify/static": "10.1.8",
+    "@fastify/swagger": "9.4.0",
+    "@fastify/swagger-ui": "6.1.2",
+    "@google/genai": "2.31.0",
+    "@xmldom/xmldom": "0.8.15",
+    "cheerio": "1.2.0",
+    "docxtemplater": "3.52.0",
+    "fastify": "5.12.7",
+    "fastify-type-provider-zod": "4.0.2",
+    "jose": "5.9.6",
+    "pg": "8.13.1",
+    "pizzip": "3.1.7",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.1",
+    "@types/pg": "8.11.10",
+    "esbuild": "0.24.0",
+    "tsx": "4.23.15",
+    "vitest": "2.1.8"
+  }
+}

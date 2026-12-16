@@ -1,0 +1,41 @@
+.instruction-overlay .wf-modal.is-wide {
+  width: min(1100px, calc(100vw - 24px));
+  height: min(94dvh, 1200px);
+  max-height: calc(100dvh - 24px);
+  overflow: hidden;
+}
+.instruction-overlay .wf-modal-body {
+  height: 100%;
+  min-height: 0;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+}
+.instruction-actions { display: flex; gap: 8px; }
+.instruction-pages {
+  grid-column: 1 / -1;
+  height: 100%;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  background: #e8edf3;
+  border: 1px solid #d5dde7;
+  border-radius: 6px;
+  padding: 12px;
+}
+.instruction-pages figure { position: relative; margin: 0 auto 16px; max-width: 960px; }
+.instruction-pages figure:last-child { margin-bottom: 0; }
+.instruction-pages img { display: block; width: 100%; height: auto; aspect-ratio: 1273 / 1800; background: #fff; box-shadow: 0 1px 5px #14243a26; }
+.instruction-pages figcaption { padding-top: 6px; text-align: center; color: #51647b; font-size: 12px; }
+.instruction-pages [role="alert"] { position: absolute; inset: 20px 16px auto; padding: 12px; background: #fff; color: #a11a1a; }
+@media (max-width: 540px) {
+  .instruction-overlay .wf-modal-body { padding: 10px; gap: 10px; }
+  .instruction-pages { padding: 5px; }
+  .instruction-actions { gap: 5px; }
+  .instruction-actions .button { padding: 8px; }
+}

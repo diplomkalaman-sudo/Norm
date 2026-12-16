@@ -1,0 +1,6 @@
+.author-watermark{flex:none;display:flex;flex-direction:column;align-items:center;gap:5px;width:100%;padding:16px 20px 22px;text-align:center;color:#526e89;font:14px/1.5 Arial,sans-serif;opacity:.8}
+.author-watermark strong{font-weight:600}
+.author-watermark a{color:inherit;text-decoration:none}
+.author-watermark a:hover{text-decoration:underline}
+.sso-entry>.author-watermark{position:relative;z-index:1;margin-top:14px}
+@media print{.author-watermark{display:none!important}}

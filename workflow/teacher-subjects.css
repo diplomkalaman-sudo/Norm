@@ -1,0 +1,43 @@
+.teacher-subjects{height:100%;min-height:0;display:flex;flex-direction:column;background:#f1f3fa;color:#025ba9;font:16px SsoCondensed,'Arial Narrow',Arial,sans-serif}
+.teacher-subject-filters{display:flex;flex-wrap:wrap;gap:14px;flex:none;align-items:end;padding:24px max(18px,calc((100vw - 1210px)/2 + 18px)) 20px;background:#fff;box-shadow:0 2px 8px #13386512}
+.teacher-subject-filters label{display:flex;flex-direction:column;gap:9px;min-width:0;width:190px;font-size:14px}
+.teacher-subject-filters select{width:100%;height:40px;padding:0 12px;border:1px solid #cdd6e2;border-radius:5px;background:#fff;color:#4e637c;font:14px SsoCondensed,'Arial Narrow',Arial,sans-serif;text-overflow:ellipsis}
+.teacher-add-button{height:40px;padding:0 18px;border:1px solid #075ba8;border-radius:5px;background:#075ba8;color:#fff;font:15px SsoCondensed,'Arial Narrow',Arial,sans-serif;cursor:pointer;white-space:nowrap}
+.teacher-add-button:hover{background:#004987}
+.teacher-add-backdrop{position:fixed;inset:0;z-index:300;display:grid;place-items:center;padding:18px;background:#10243c72}
+.teacher-add-dialog{width:100%;color:#18344f}
+.teacher-add-dialog h2{margin:0 0 8px;color:#075ba8;font-size:24px}
+.teacher-add-dialog p{margin:0 0 18px;color:#63758a;font-size:15px}
+.teacher-add-dialog label{display:grid;gap:7px;margin-bottom:12px;font-size:14px}
+.teacher-add-dialog input,.teacher-add-dialog select{width:100%;padding:9px 11px;border:1px solid #cdd6e2;border-radius:5px;background:#fff;color:#18344f;font:15px SsoCondensed,'Arial Narrow',Arial,sans-serif}
+.teacher-add-dialog select{height:auto;min-height:40px}
+.teacher-add-dialog select[size]{min-height:85px}
+.teacher-add-dialog option{padding:5px}
+.teacher-add-details{display:grid;gap:5px;margin-top:14px;padding:13px;border-radius:6px;background:#edf5fd;color:#315571;font-size:14px}
+.teacher-add-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:20px}
+.teacher-add-actions button{padding:9px 16px;border:1px solid #cdd6e2;border-radius:5px;background:#fff;color:#075ba8;font:15px SsoCondensed,'Arial Narrow',Arial,sans-serif;cursor:pointer}
+.teacher-add-actions button:last-child{border-color:#075ba8;background:#075ba8;color:#fff}
+.teacher-add-actions button:disabled{opacity:.5;cursor:default}
+.teacher-subject-body{flex:1;min-height:0;display:flex;max-width:1210px;width:100%;margin:0 auto;padding-top:16px}
+.teacher-subject-sidebar{width:340px;flex:none;background:#fff;overflow:auto;box-shadow:0 1px 5px #1d37600d}
+.teacher-subject-tabs{display:flex;border-bottom:1px solid #e0e5ee;min-height:72px}
+.teacher-subject-tabs button{flex:1;min-width:0;border:0;background:none;color:#9da9ba;text-align:left;padding:17px;font:14px SsoCondensed,'Arial Narrow',Arial,sans-serif}
+.teacher-subject-tabs button[aria-selected=true]{color:#025ba9}
+.teacher-subject-search{padding:18px}
+.teacher-subject-search label{display:block;margin-bottom:9px;line-height:1.55}
+.teacher-subject-search small{display:block;font-size:13px}
+.teacher-subject-search input{width:100%;height:40px;border:1px solid #cdd6e2;border-radius:4px;padding:7px 9px;color:#152841;font:inherit}
+.teacher-subject-list-title{margin:0;padding:0 18px 9px}
+.teacher-subject-list{padding:0 18px 18px;display:flex;flex-direction:column;gap:8px}
+.teacher-subject-list button{width:100%;padding:9px 10px;border:1px solid #cbd6e2;border-radius:4px;background:#fff;color:#025ba9;text-align:left;line-height:1.5;font:15px SsoCondensed,'Arial Narrow',Arial,sans-serif}
+.teacher-subject-list button:hover{background:#f3f8ff;border-color:#78a9d4}
+.teacher-subject-list button:disabled{opacity:.6}
+.teacher-subject-list button span{float:right;color:#18a668}
+.teacher-subject-empty{padding:4px 18px;color:#8292a7;font-size:14px}
+.teacher-subject-sidebar .wf-error{margin:10px 18px}
+.teacher-subject-sidebar .wf-error button{display:block;border:0;background:none;color:#025ba9;text-decoration:underline;cursor:pointer}
+.teacher-subject-list button small{display:block;margin-top:5px;color:#667b91;font-size:13px}
+.teacher-subject-blank{flex:1;min-width:0;padding:24px 36px;max-width:650px;color:#51677c;line-height:1.65}
+.teacher-subject-blank h2{margin-top:0;color:#025ba9;font-size:24px;font-weight:500}
+@media(max-width:700px){.teacher-subject-blank{display:none}.teacher-subject-sidebar{width:100%}}
+@media(max-width:700px){.teacher-subject-filters{flex-wrap:wrap;padding:14px;gap:10px}.teacher-subject-filters label{width:calc(50% - 5px)}.teacher-subject-body{padding-top:0}.teacher-subject-sidebar{width:min(100%,320px)}}
