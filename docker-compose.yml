@@ -1,0 +1,65 @@
+# Локальный показ и пробное развёртывание: база PostgreSQL + сайт с API.
+#
+#   docker compose up -d --build
+#   docker compose exec app node dist/seed.js     # демо-данные (по желанию)
+#   открыть http://localhost:3001
+#
+# Для рабочего сервера университета задайте в .env рядом с этим файлом:
+#   NODE_ENV=production, AUTH_MODE=oidc, APP_URL=https://..., OIDC_*, POSTGRES_PASSWORD и ключ ИИ
+# (полный список с пояснениями — .env.example).
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: syllabus
+      POSTGRES_USER: syllabus
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-syllabus}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    # Только для локального доступа (разработка, резервные копии); наружу порт не открывается.
+    ports:
+      - '127.0.0.1:${DB_PORT:-5432}:5432'
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U syllabus -d syllabus']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - '${APP_PORT:-3001}:3001'
+    environment:
+      NODE_ENV: ${NODE_ENV:-development}
+      DATABASE_URL: postgres://syllabus:${POSTGRES_PASSWORD:-syllabus}@db:5432/syllabus
+      APP_URL: ${APP_URL:-http://localhost:3001}
+      TRUST_PROXY: ${TRUST_PROXY:-false}
+      AUTH_MODE: ${AUTH_MODE:-dev}
+      OIDC_ISSUER: ${OIDC_ISSUER:-}
+      OIDC_CLIENT_ID: ${OIDC_CLIENT_ID:-}
+      OIDC_CLIENT_SECRET: ${OIDC_CLIENT_SECRET:-}
+      OIDC_SCOPES: ${OIDC_SCOPES:-openid profile email}
+      OIDC_CLAIM_SUBJECT: ${OIDC_CLAIM_SUBJECT:-sub}
+      OIDC_CLAIM_IIN: ${OIDC_CLAIM_IIN:-iin}
+      OIDC_CLAIM_NAME: ${OIDC_CLAIM_NAME:-name}
+      OIDC_CLAIM_EMAIL: ${OIDC_CLAIM_EMAIL:-email}
+      OIDC_CLAIM_POSITION: ${OIDC_CLAIM_POSITION:-position}
+      OIDC_CLAIM_DEPARTMENT: ${OIDC_CLAIM_DEPARTMENT:-department_code}
+      OIDC_CLAIM_ROLES: ${OIDC_CLAIM_ROLES:-}
+      OIDC_ROLE_MAP: ${OIDC_ROLE_MAP:-}
+      ADMIN_IINS: ${ADMIN_IINS:-}
+      APPROVAL_ROUTE: ${APPROVAL_ROUTE:-department,umr,director}
+      # ИИ-помощник (пустой ключ — помощник сообщит, что ключ не задан)
+      AI_PROVIDER: ${AI_PROVIDER:-gemini}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      RATE_LIMIT_PER_HOUR: ${RATE_LIMIT_PER_HOUR:-10}
+
+volumes:
+  pgdata:

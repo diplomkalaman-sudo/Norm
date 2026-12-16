@@ -1,0 +1,36 @@
+# Free demo web service. PostgreSQL is supplied by a separate Neon Free project.
+services:
+  - type: web
+    name: syllabus-su
+    runtime: docker
+    plan: free
+    region: frankfurt
+    branch: main
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    envVars:
+      # Preserve the existing demo-role login. University SSO is configured separately.
+      - key: NODE_ENV
+        value: development
+      - key: HOST
+        value: 0.0.0.0
+      # The public interface is served only by GitHub Pages.
+      - key: SERVE_FRONTEND
+        value: "false"
+      - key: AUTH_MODE
+        value: dev
+      - key: TRUST_PROXY
+        value: "true"
+      - key: AI_PROVIDER
+        value: gemini
+      - key: GEMINI_MODEL
+        value: gemini-3.1-flash-lite
+      - key: PDF_MODE
+        value: "off"
+      - key: APP_URL
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false

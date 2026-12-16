@@ -1,0 +1,44 @@
+{
+  "name": "satbayev-documents",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c blue,green \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:web": "vite --host 0.0.0.0",
+    "dev:api": "npm run dev -w server",
+    "start:api": "npm run serve -w server",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "typecheck": "tsc --noEmit && npm run typecheck -w server",
+    "test": "npm run test -w server",
+    "test:e2e": "playwright test",
+    "server:build": "npm run build -w server",
+    "server:start": "npm run start -w server",
+    "db:migrate": "npm run migrate -w server",
+    "db:seed": "npm run seed -w server"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@types/node": "^26.6.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "concurrently": "^10.0.6",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.10"
+  },
+  "dependencies": {
+    "jszip": "^3.10.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "3.25.76"
+  },
+  "workspaces": [
+    "server"
+  ],
+  "overrides": {
+    "zod-to-json-schema": "3.23.5",
+    "@xmldom/xmldom": "0.8.15"
+  }
+}
